@@ -8,10 +8,9 @@ archaeologists, to /output/entry.txt.
 import os
 
 PLACARD = (
-    "The smoke alarm, fixed to the ceiling, screamed whenever toast burned "
-    "and stayed silent during actual fires, and its low-battery chirp, once "
-    "begun in the small hours, was endured for a week before anyone found "
-    "a ladder."
+    "The smoke alarm, fixed to the ceiling, screamed at burnt toast and "
+    "slept through real fires; its low-battery chirp, once begun in the "
+    "small hours, was endured for a week before anyone found a ladder."
 )
 
 def main():
